@@ -1,0 +1,45 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 13px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #2c2c2c; /* El color del fondo de la página web */
+    color: #ffffff; /* El color del texto*/ 
+    margin-left: 50px;
+}
+h1 {
+    color: #ff0055; /* El color de la cabecera */
+    font-size: 30px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+    text-align: center;
+    animation: color-change 5s infinite;
+}
+
+h2 {
+    color: #269939; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+    text-align: center;
+}
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p {
+    font-size: 15px; /* El tamaño de la fuente de la cabecera */
+}
+
+img:hover{
+    cursor: pointer;
+    opacity: 50%;
+}
+
+
+@keyframes color-change {
+  0%   { color: rgb(170, 13, 26); }
+  25%  { color: rgb(201, 0, 167 ); }
+  50%  { color: rgb(255, 0, 76); }
+  75%  { color: rgb(201, 0, 167); }
+  100% { color: rgb(170, 13, 26); }
+}
